@@ -1,0 +1,145 @@
+# a="deepthi"
+# n=len(a)
+# str=a[0]+a[int((n-1)/2)]+a[n-1]
+# print(str)
+
+
+# t="tttttttt"
+# str=a[:int((n-1)/2):]+t+a[int((n-1)/2)+1::]
+# print(str)
+
+# i=0
+# str=""
+# res=""
+# while(i<5):
+#     a=input()
+#     n=len(a)
+#     str=a[0]+a[int((n-1)/2)]+a[n-1]
+#     res+=str
+#     i+=1
+# print(res)
+
+# str="KUYohlieufglfELIFGLEfg"
+# str1,str2="",""
+# for i in str:
+#     if i.islower():
+#         str1+=i
+#     else:
+#         str2+=i
+# print(str1+str2)
+
+
+# str="KUYohlieufglfELIFGLEfg"
+# a,b,c,x,y=0,0,0,0,0
+# for i in str:
+#     if i.isalpha():
+#         a+=1
+#         if i.islower():
+#             x+=1
+#         else:
+#             y+=1
+#     elif i.isnumeric():
+#         b+=1
+#     else:
+#         c+=1
+# print(a,x,y,b,c)
+
+
+# str1,str2="asdgsdgsa","asgdsgasd"
+# str1,str2="fgsdfgfdg","asdgsdfghth"
+# i=0
+# if len(str1)!=len(str2):
+#     i=-1
+# else:
+#     for i in str1:
+#         if str1.count(i)!=str2.count(i):
+#             i=-1
+# if i==-1:
+#     print(False)
+# else:
+#     print(True)
+
+# str="adsfilhsddfgdooekeldfgoewndfg"
+# tar="dfg"
+# c=0
+# for i in range(len(str)):
+#     if str[i].lower()==tar[0].lower():
+#         s=str[i:len(tar)+i:]
+#         if(s.lower==tar.lower()):
+#             c+=1
+# print(c)
+
+
+# str="KUYohli345eufg354lfELIF436G467LEfg"
+# b=0
+# c=0
+# for i in str:
+#     if i.isnumeric():
+#         b+=int(i)
+#         c+=1
+# print(b,(b/c))
+
+
+
+# arr=[0]*26
+# str="KUYohli345eufg354lfELIF436G467LEfg"
+# for i in str:
+#      i=i.lower()
+#      if 'a' <= i <= 'z':
+#         arr[ord(i) -97] += 1
+# print(arr)
+
+# str="adsfilhsddfgdooekeldfgoewndfg"
+# tar="dfg"
+# c=0
+# for i in range(len(str)):
+#     if str[i].lower()==tar[0].lower():
+#         s=str[i:len(tar)+i:]
+#         if(s.lower()==tar.lower()):
+#             break
+# print(i)
+
+# str="afhdfhfnd-fsdkfnlihaewf-awkjfbaifsdf-efnjasf-  -saffs"
+# str1=str.split("-")
+# print(str1)
+# for i in str1:
+#     if(i.isspace()):
+#         str1.remove(i)
+# print(str1)
+
+# str="dsfhuiehf9832hr3n"
+# str1=""
+# for i in str:
+#     if i.isnumeric():
+#         str1+=i
+# print(str1)
+
+# str="dsfhuiehf9*&@832hr3n"
+# str1=""
+# for i in str:
+#     if i.isalnum():
+#         str1+=i
+# print(str1)
+
+
+# str=['afhdfhfnd', 'fsdkfn&*(lihaewf', 'awkjfbaifsdf', 'efnj&*(asf', 'saf^&fs']
+# for i in str:
+#     if i.isalnum():
+#         print(i)
+
+# str="dsno0ru9u&*^Yhjnknsa"
+# str1=""
+# for i in str:
+#     if i.isalnum():
+#         str1+=i
+#     else:
+#         str1+='#'
+# print(str1)
+
+str="qwertyuioprpoiuytrewq"
+# str="qwertyuioprqwertyuiop"
+str2=str[::-1]
+if str[:int (len(str)/2):]==str[int ((len(str)+1)/2)::]:
+    print("Symentrical")
+if(str==str2):
+    print("palindrome")
